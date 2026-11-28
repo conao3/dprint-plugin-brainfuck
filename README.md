@@ -1,4 +1,8 @@
-# dprint-plugin-brainfuck
+<p align="center"><img src="docs/assets/banner.png" alt="dprint-plugin-brainfuck: A dprint plugin for formatting Brainfuck code" width="880"></p>
+<p align="center"><strong>A dprint plugin for formatting Brainfuck code</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/dprint-plugin-brainfuck" alt="License"></a> <a href="https://github.com/conao3/dprint-plugin-brainfuck/stargazers"><img src="https://img.shields.io/github/stars/conao3/dprint-plugin-brainfuck?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#installation">Installation</a> | <a href="#configuration">Configuration</a> | <a href="#development">Development</a> | <a href="#license">License</a></p>
+<h1>dprint-plugin-brainfuck</h1>
 
 A [dprint](https://dprint.dev/) plugin for formatting [Brainfuck](https://en.wikipedia.org/wiki/Brainfuck) code.
 
